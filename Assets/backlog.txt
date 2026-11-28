@@ -1,0 +1,19 @@
+TODO:
+- command design pattern
+
+
+
+
+- start next turn on game start
+
+big:
+- create gameplay prolog
+- move all the magic numbers to one place
+- take object instantiation away from GameBoardDetailAdder (maybe make Structure not GameObject)
+
+small:
+- NewTurnStarter - TurnNumber should start at ?
+
+maybe:
+- add NullObject Pattern to resource propagation
+- undo: command vs memento

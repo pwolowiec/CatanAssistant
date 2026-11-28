@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 556b7ca266e3f8c418471e6b68a3cd7f
+timeCreated: 1505395315
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Open Sans
+  fontNames:
+  - Open Sans
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 1c903be9101a39b468782b15669ce684, type: 3}
+  - {fileID: 12800000, guid: 1abd9efba60d2ae42a2fa50fb815806e, type: 3}
+  - {fileID: 12800000, guid: 3df4f11d60c79f948abe607f1696bee7, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

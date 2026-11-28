@@ -1,0 +1,47 @@
+THE PAST (version history):
+
+0.1     basic setup, most things rushed
+0.1.1   reworked overall turn and player structure + made a setup panel
+0.1.2   reworked victory points/knights/longest road counting and displaying + started to add some sweet panel animations
+0.1.3   reworked resource counting
+0.1.4   reworked structure building + added a robber (there are almost none noticeable changes, but there are some major code changes - this was not a small update)
+0.1.5   reworked board building and areas (again, big update code-wise, not really noticeable)
+0.2     just symbolical number change + some minor graphics updates - but this concludes all the rework needed to be done to have a good base for future changes. Overall I'm pleased
+
+
+THE FAR FUTURE (big picture):
+
+0.3     mostly changes to the code and such, invisible to the user. Providing good base for program expansion
+0.4     more stats and charts - total resources, robber, points, road, multi-game content (saving stats)
+0.5     more content - boards, Seafarers + Cities & Knights, some custom rules and overall making this actually useful - if I play with this I want to minimize it-cannot-do-that-yets. (possibly swap this version with 0.4)
+0.6     Explorers & Pirates probably, but honestly I didn't look that far
+
+0.?     Traders & Barbarians, Game of Thrones, more maps (official or otherwise), more custom rules
+0.?     Graphics
+
+1.0     something I can present to the people, I aim to include content from all expansions, more stats, better graphics, custom changes and so on. Excluding external suggestions this would be all I can offer at this point, thus making it the end goal... Or... I don't know.
+
+
+THE NEAR FUTURE (small picture):
+ 
+0.2 -> 0.3:
+- "back" button
+- proper backlog and version history
+- class diagram (with the following class clean-up)
+- variable resolution support
+- Android release
+- unit tests (?) + automated integration tests
+- board design panel (Editor only)
+- deal with as many TODOs as possible
+- some data saving?
+- go through all Rider suggestions
+- meta stats (?) I just love stats
+
+
+SOMEDAY/MAYBE:
+
+- rework the fantastic Longest Road algorithm
+- look into slow board building
+- maybe rework player naming (instead of {Red, Blue, ...} go with {First, Second, ...} or something else)
+- colors/graphics/fonts/buttons
+- rework dice roll chart looks

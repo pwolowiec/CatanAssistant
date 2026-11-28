@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: db816b5297db2ac438422a1ca8d8e408
+timeCreated: 1501424397
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Alegreya SC
+  fontNames:
+  - Alegreya SC
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 8ce4f6f6a06678149a248db9e4916060, type: 3}
+  - {fileID: 12800000, guid: 9472f61c2abb7b84f9f70f6d931f6173, type: 3}
+  - {fileID: 12800000, guid: c6a8a3ee78f09a04bbd791a4b67497d9, type: 3}
+  - {fileID: 12800000, guid: b731610faa011ee47bab33b8df44b12b, type: 3}
+  - {fileID: 12800000, guid: 33db583f13f60f44d866c26fffdf0f32, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
